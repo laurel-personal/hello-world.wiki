@@ -16,6 +16,12 @@ Provides surfing information for a specific beach. You can get the {beachId} fro
 
 ### Path parameters
 
+`{beachId}`
+
+ID of the beach for which you want a surf report. You can get the {beachId} from [our website](http://www.example.com)
+
+ 
+
 
 
 

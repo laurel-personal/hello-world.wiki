@@ -10,7 +10,7 @@ http://www.example.com
 
 `GET` /surfreport/{beachId}
 
-Provides surfing information for a specific beach. You can get the `{beachId}` from [our website](http://www.example.com). The response includes the surf height, the wind, temp, the tide, and an overall recommendation.
+Provides surfing information for a specific beach. The response includes the surf height, the wind, temp, the tide, and an overall recommendation.
 
 ## Request parameters
 
